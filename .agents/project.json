@@ -1,0 +1,19 @@
+{
+  "name": "avatarsniff",
+  "tracker": {
+    "type": "none"
+  },
+  "releaseFlow": "main-only",
+  "branches": {
+    "production": "main"
+  },
+  "envs": {
+    "production": {
+      "url": "https://avatarsniff.tunc.co",
+      "coolifyApps": [
+        "m94fv81w36ures36sjaoruli"
+      ],
+      "ciBranch": "main"
+    }
+  }
+}
