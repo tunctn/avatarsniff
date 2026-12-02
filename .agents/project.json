@@ -15,5 +15,28 @@
       ],
       "ciBranch": "main"
     }
+  },
+  "verify": {
+    "base": "origin/main",
+    "rules": [
+      {
+        "name": "everything",
+        "paths": [
+          "**"
+        ],
+        "run": [
+          "cd lib && ./node_modules/.bin/vitest run",
+          "cd lib && ./node_modules/.bin/tsc --noEmit",
+          "cd lib && ./node_modules/.bin/tsup",
+          "cd site && ./node_modules/.bin/next build"
+        ]
+      }
+    ],
+    "full": [
+      "cd lib && ./node_modules/.bin/vitest run",
+      "cd lib && ./node_modules/.bin/tsc --noEmit",
+      "cd lib && ./node_modules/.bin/tsup",
+      "cd site && ./node_modules/.bin/next build"
+    ]
   }
 }
